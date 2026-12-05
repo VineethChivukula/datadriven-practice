@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/vineethchivukula), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Medium | 2026-10-25 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-21 |
 
 <!-- datadriven:index:end -->
