@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/vineethchivukula), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Monthly Signup Counts](./practice/sql/monthly-signup-counts) | SQL | Easy | 2026-12-05 |
+| [Signup Season](./practice/sql/signup-season) | SQL | Easy | 2026-12-05 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 
